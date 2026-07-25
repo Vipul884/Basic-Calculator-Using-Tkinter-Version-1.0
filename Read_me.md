@@ -1,6 +1,6 @@
-# Tkinter Calculator
+# Tkinter Calculator 
 
-A simple calculator application built using **Python** and the **Tkinter** GUI library.
+A simple calculator application built using **Python** and the **Tkinter** GUI library. In the Learning Phase of python.
 
 This project was created to practice GUI development, button events, functions, exception handling, and basic arithmetic operations in Python.
 
